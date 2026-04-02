@@ -1,7 +1,7 @@
 /** Edit this file to personalize your portfolio. */
 
 export const profile = {
-  name: 'Your Name',
+  name: 'Vijay Kumar Neelasetty',
   title: 'Full-stack developer · Open to opportunities',
   tagline:
     'I build fast, accessible web apps with React and TypeScript—and I care about clear UX and solid engineering.',
