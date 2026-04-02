@@ -1,9 +1,9 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// User/org site (yourusername.github.io): keep base '/'.
-// Project site (yourusername.github.io/repo/): set base to '/repo/'.
+// Project repo → Pages URL is https://USERNAME.github.io/REPO_NAME/
+// Must match the repo name (case-sensitive in the path GitHub uses).
 export default defineConfig({
   plugins: [react()],
-  base: '/',
+  base: '/SpecialistArchitect/',
 })
