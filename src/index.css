@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&display=swap');
+
+:root {
+  --bg: #0c0f14;
+  --surface: #141a22;
+  --text: #f0f3f7;
+  --text-soft: #c4cad4;
+  --muted: #8b95a5;
+  --border: #252d3a;
+  --border-strong: #3d4758;
+  --accent: #3ee0b8;
+  --accent-dim: #2bb894;
+  --accent-hover: #5ae8c8;
+  --radius: 14px;
+  --radius-sm: 8px;
+  --max: 1040px;
+  --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+code {
+  font-family: ui-monospace, monospace;
+}
