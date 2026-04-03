@@ -8,9 +8,13 @@ const apiUrl =
   'https://api.openai.com/v1/chat/completions'
 
 function buildContext(): string {
+  const h = profile.hero
   return [
     `Name: ${profile.name}`,
     `Title: ${profile.title}`,
+    `Role: ${h.headlineRole} · ${h.headlineSubtitle}`,
+    `Declaration: ${h.declaration}`,
+    `Expertise: ${h.expertise.join(' ')}`,
     `About: ${profile.about.join(' ')}`,
     `Skills: ${profile.skills.map((s) => s.name).join(', ')}`,
     `Projects: ${profile.projects.map((p) => p.title).join('; ')}`,
@@ -38,6 +42,10 @@ function demoReply(userText: string): string {
   }
   if (/who are you|about/.test(q)) {
     return profile.about[0] ?? `${profile.name} — ${profile.title}`
+  }
+  if (/architect|role|expert|b2b|disney/.test(q)) {
+    const h = profile.hero
+    return `${h.headlineRole} · ${h.headlineSubtitle}. ${h.declaration} Expertise highlights: ${h.expertise.map((e) => e.replace(/^\[Placeholder\]\s*/, '')).join(' ')}`
   }
   if (/api|openai|key/.test(q)) {
     return 'To use a real model, set VITE_OPENAI_API_KEY (and optionally VITE_OPENAI_API_URL) at build time. Note: the key is embedded in the static bundle—use a backend proxy for production secrets.'

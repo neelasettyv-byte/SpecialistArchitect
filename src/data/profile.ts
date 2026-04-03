@@ -2,20 +2,37 @@
 
 export const profile = {
   name: 'Vijay Kumar Neelasetty',
-  title: 'Full-stack developer · Open to opportunities',
+  /** Shown in meta / assistant context; keep in sync with hero roles or customize. */
+  title: 'Full Stack Web Architect · Web Developer',
   tagline:
-    'I build fast, accessible web apps with React and TypeScript—and I care about clear UX and solid engineering.',
+    '[Placeholder] I lead architecture and delivery for large-scale web platforms—from discovery through production.',
   email: 'you@example.com',
   location: 'City, Country',
-  avatarInitials: 'YN',
+  avatarInitials: 'VN',
+
+  /** Hero banner: set usePublicHeroBanner true and add public/hero-banner.jpg (or .png) to replace the default artwork. */
+  hero: {
+    usePublicHeroBanner: false,
+    publicHeroBannerFile: 'hero-banner.jpg',
+    headlineRole: 'Full Stack Web Architect',
+    headlineSubtitle: 'Web Developer',
+    declaration:
+      '[Placeholder] I declare my focus as end-to-end web architecture and delivery—translating complex product goals into reliable, scalable systems.',
+    expertise: [
+      '[Placeholder] Deep experience shaping high-traffic consumer web and digital experiences (including entertainment-scale properties).',
+      '[Placeholder] Expert in large-scale B2B digital platforms—integrations, workflows, and multi-tenant delivery.',
+      '[Placeholder] From system design and APIs to performance, accessibility, and operational excellence.',
+    ],
+  },
+
   social: {
-    github: 'https://github.com/yourusername',
+    github: 'https://github.com/neelasettyv-byte',
     linkedin: 'https://linkedin.com/in/yourusername',
     twitter: 'https://x.com/yourusername',
   },
   about: [
-    "I'm a developer who enjoys turning ambiguous problems into shipped software. I work across the stack, with a focus on TypeScript, React, and well-tested APIs.",
-    'Outside of code, I contribute to open source, write about engineering, and keep learning new tools when they solve real problems.',
+    '[Placeholder] I enjoy turning ambiguous stakeholder needs into clear architecture and shipped product. I work across the stack with emphasis on maintainability and measurable outcomes.',
+    '[Placeholder] Outside of delivery, I stay current on platform trends, internal tooling, and how teams scale engineering practices.',
   ],
   skills: [
     { name: 'TypeScript', level: 90 },
@@ -29,23 +46,23 @@ export const profile = {
     {
       title: 'Portfolio site',
       description:
-        'This very site: React, Vite, TypeScript, deployed on GitHub Pages with a demo AI chat widget.',
+        'This site: React, Vite, TypeScript, GitHub Pages, automated deploy on push to main.',
       tags: ['React', 'Vite', 'GitHub Pages'],
-      links: { live: '#', repo: 'https://github.com/yourusername/yourusername.github.io' },
+      links: { live: '#', repo: 'https://github.com/neelasettyv-byte/SpecialistArchitect' },
     },
     {
       title: 'API starter kit',
       description:
-        'Opinionated REST API template with validation, logging, and deployment notes.',
+        '[Placeholder] Opinionated REST API template with validation, logging, and deployment notes.',
       tags: ['Node', 'TypeScript'],
-      links: { live: '#', repo: 'https://github.com/yourusername' },
+      links: { live: '#', repo: 'https://github.com/neelasettyv-byte' },
     },
     {
       title: 'Design system',
       description:
-        'Reusable UI primitives and tokens used across internal dashboards.',
+        '[Placeholder] Reusable UI primitives and tokens used across internal dashboards.',
       tags: ['React', 'CSS', 'A11y'],
-      links: { live: '#', repo: 'https://github.com/yourusername' },
+      links: { live: '#', repo: 'https://github.com/neelasettyv-byte' },
     },
   ],
   experience: [
@@ -54,9 +71,9 @@ export const profile = {
       company: 'Example Corp',
       period: '2022 — Present',
       bullets: [
-        'Led migration of a legacy dashboard to React and TypeScript.',
-        'Improved Core Web Vitals on key flows by ~35%.',
-        'Mentored junior engineers and defined frontend coding standards.',
+        '[Placeholder] Led migration of a legacy dashboard to React and TypeScript.',
+        '[Placeholder] Improved Core Web Vitals on key flows by ~35%.',
+        '[Placeholder] Mentored engineers and defined frontend standards.',
       ],
     },
     {
@@ -64,8 +81,8 @@ export const profile = {
       company: 'Another Co',
       period: '2019 — 2022',
       bullets: [
-        'Built customer-facing features with React and GraphQL.',
-        'Owned on-call rotation and incident postmortems.',
+        '[Placeholder] Built customer-facing features with React and GraphQL.',
+        '[Placeholder] Owned on-call rotation and incident reviews.',
       ],
     },
   ],

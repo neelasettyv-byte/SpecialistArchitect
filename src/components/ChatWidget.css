@@ -16,7 +16,7 @@
   font-weight: 800;
   font-size: 0.75rem;
   letter-spacing: 0.04em;
-  color: var(--bg);
+  color: var(--on-accent);
   background: linear-gradient(135deg, var(--accent), var(--accent-dim));
   box-shadow: var(--shadow-lg);
   transition: transform 0.15s, filter 0.15s;
@@ -89,7 +89,7 @@
 .chat-widget__bubble--user {
   align-self: flex-end;
   background: var(--accent);
-  color: var(--bg);
+  color: var(--on-accent);
 }
 
 .chat-widget__bubble--assistant {
@@ -135,7 +135,7 @@
   border: none;
   cursor: pointer;
   background: var(--accent);
-  color: var(--bg);
+  color: var(--on-accent);
 }
 
 .chat-widget__form button:disabled {
