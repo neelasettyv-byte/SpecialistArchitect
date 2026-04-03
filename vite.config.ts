@@ -1,9 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Project repo → Pages URL is https://USERNAME.github.io/REPO_NAME/
-// Must match the repo name (case-sensitive in the path GitHub uses).
+// Local dev: base is '/'. CI sets VITE_BASE_PATH (see .github/workflows/deploy.yml).
+// Manual prod build for a project repo: VITE_BASE_PATH=/YourRepoName/ npm run build
+const base = process.env.VITE_BASE_PATH ?? '/'
+
 export default defineConfig({
   plugins: [react()],
-  base: '/SpecialistArchitect/',
+  base: base.endsWith('/') ? base : `${base}/`,
 })

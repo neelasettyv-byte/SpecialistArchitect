@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://vijaysivasatya.github.io/SpecialistArchitect",
+  "homepage": "https://neelasettyv-byte.github.io/SpecialistArchitect",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
