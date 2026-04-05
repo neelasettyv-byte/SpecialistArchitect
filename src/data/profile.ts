@@ -2,26 +2,26 @@
 
 export const profile = {
   name: 'Vijay Kumar Neelasetty',
-  /** Shown in meta / assistant context; keep in sync with hero roles or customize. */
-  title: 'Full Stack Web Architect · Web Developer',
+  title: 'Senior Full Stack Developer · 15+ years',
   tagline:
-    '[Placeholder] I lead architecture and delivery for large-scale web platforms—from discovery through production.',
+    'I ship end-to-end systems—from React and Next.js frontends to Node, Python, and .NET services, on AWS and Azure, with Docker and Kubernetes in production.',
   email: 'you@example.com',
   location: 'City, Country',
   avatarInitials: 'VN',
 
-  /** Hero banner: set usePublicHeroBanner true and add public/hero-banner.jpg (or .png) to replace the default artwork. */
   hero: {
     usePublicHeroBanner: false,
     publicHeroBannerFile: 'hero-banner.jpg',
-    headlineRole: 'Full Stack Web Architect',
-    headlineSubtitle: 'Web Developer',
+    headlineRole: 'Senior Full Stack Developer',
+    headlineSubtitle: '15+ years · Cloud · AI-native',
     declaration:
-      '[Placeholder] I declare my focus as end-to-end web architecture and delivery—translating complex product goals into reliable, scalable systems.',
+      'I design and deliver production-grade web platforms across modern frontends, polyglot backends, and cloud-native operations—with a growing focus on AI-native products.',
     expertise: [
-      '[Placeholder] Deep experience shaping high-traffic consumer web and digital experiences (including entertainment-scale properties).',
-      '[Placeholder] Expert in large-scale B2B digital platforms—integrations, workflows, and multi-tenant delivery.',
-      '[Placeholder] From system design and APIs to performance, accessibility, and operational excellence.',
+      'Frontend: React, Next.js, Angular, Vue.js, and TypeScript at scale.',
+      'Backend: Node.js, Python, and .NET—APIs, integrations, and resilient services.',
+      'Cloud & ops: AWS (Udemy-certified developer path) and Azure; Docker and Kubernetes for containerised workloads in production.',
+      'CRM & enterprise: Salesforce and Lightning Web Components where the product demands it.',
+      'AI: LangChain, OpenAI, and FastAPI for AI-native applications.',
     ],
   },
 
@@ -31,58 +31,64 @@ export const profile = {
     twitter: 'https://x.com/yourusername',
   },
   about: [
-    '[Placeholder] I enjoy turning ambiguous stakeholder needs into clear architecture and shipped product. I work across the stack with emphasis on maintainability and measurable outcomes.',
-    '[Placeholder] Outside of delivery, I stay current on platform trends, internal tooling, and how teams scale engineering practices.',
+    'I am a Senior Full Stack Developer with 15+ years of experience building and operating software for real users and businesses. My frontend work spans React, Next.js, Angular, Vue.js, and TypeScript; on the backend I use Node.js, Python, and .NET to ship APIs, integrations, and maintainable services.',
+    'I hold AWS certification via Udemy and have hands-on production experience on AWS and Azure, deploying containerised applications with Docker and Kubernetes. I also build on Salesforce and Lightning Web Components when the roadmap requires it. Today I focus heavily on AI-native applications using LangChain, OpenAI, and FastAPI—without losing sight of security, observability, and operability.',
   ],
   skills: [
-    { name: 'TypeScript', level: 90 },
-    { name: 'React', level: 92 },
-    { name: 'Node.js', level: 78 },
-    { name: 'CSS / Design systems', level: 85 },
-    { name: 'Testing (Vitest, RTL)', level: 80 },
-    { name: 'Git / CI', level: 88 },
+    { name: 'TypeScript', level: 95 },
+    { name: 'React & Next.js', level: 94 },
+    { name: 'Angular & Vue.js', level: 88 },
+    { name: 'Node.js', level: 92 },
+    { name: 'Python & FastAPI', level: 90 },
+    { name: '.NET', level: 86 },
+    { name: 'AWS & Azure', level: 90 },
+    { name: 'Docker & Kubernetes', level: 88 },
+    { name: 'Salesforce & LWC', level: 82 },
+    { name: 'LangChain & OpenAI', level: 88 },
   ],
   projects: [
     {
       title: 'Portfolio site',
       description:
-        'This site: React, Vite, TypeScript, GitHub Pages, automated deploy on push to main.',
-      tags: ['React', 'Vite', 'GitHub Pages'],
+        'This site: React, Vite, TypeScript, GitHub Pages, CI deploy on push to main.',
+      tags: ['React', 'Vite', 'GitHub Actions'],
       links: { live: '#', repo: 'https://github.com/neelasettyv-byte/SpecialistArchitect' },
     },
     {
-      title: 'API starter kit',
+      title: 'AI-native services',
       description:
-        '[Placeholder] Opinionated REST API template with validation, logging, and deployment notes.',
-      tags: ['Node', 'TypeScript'],
+        'Patterns and apps combining LangChain, OpenAI APIs, and FastAPI backends—structured outputs, retrieval, and production-minded error handling.',
+      tags: ['LangChain', 'OpenAI', 'FastAPI', 'Python'],
       links: { live: '#', repo: 'https://github.com/neelasettyv-byte' },
     },
     {
-      title: 'Design system',
+      title: 'Cloud-native delivery',
       description:
-        '[Placeholder] Reusable UI primitives and tokens used across internal dashboards.',
-      tags: ['React', 'CSS', 'A11y'],
+        'Containerised workloads on AWS and Azure: images, orchestration with Kubernetes, and CI/CD that matches how teams ship in production.',
+      tags: ['AWS', 'Azure', 'Docker', 'Kubernetes'],
       links: { live: '#', repo: 'https://github.com/neelasettyv-byte' },
     },
   ],
   experience: [
     {
-      role: 'Senior Software Engineer',
-      company: 'Example Corp',
-      period: '2022 — Present',
+      role: 'Senior Full Stack Developer',
+      company: 'Product & platform teams',
+      period: '2020 — Present',
       bullets: [
-        '[Placeholder] Led migration of a legacy dashboard to React and TypeScript.',
-        '[Placeholder] Improved Core Web Vitals on key flows by ~35%.',
-        '[Placeholder] Mentored engineers and defined frontend standards.',
+        'Lead full-stack delivery across React / Next.js / Angular / Vue and TypeScript, with Node.js, Python, and .NET services.',
+        'Production AWS and Azure: networking, identity, observability, and cost-aware architecture; Docker and Kubernetes for containerised apps.',
+        'Salesforce and Lightning Web Components for enterprise workflows where CRM is in scope.',
+        'AI-native features with LangChain, OpenAI, and FastAPI—prototyping through hardened APIs.',
       ],
     },
     {
-      role: 'Software Engineer',
-      company: 'Another Co',
-      period: '2019 — 2022',
+      role: 'Full Stack Developer → Senior',
+      company: 'Enterprise & digital programmes',
+      period: '2010 — 2020',
       bullets: [
-        '[Placeholder] Built customer-facing features with React and GraphQL.',
-        '[Placeholder] Owned on-call rotation and incident reviews.',
+        'Built and scaled web applications across multiple stacks; deepened expertise in TypeScript, SPA frameworks, and service-oriented backends.',
+        'Partnered with product and ops on releases, performance, and reliability.',
+        'Expanded into cloud platforms, automation, and repeatable deployment practices.',
       ],
     },
   ],
